@@ -104,6 +104,8 @@ Its working pretty well so far, there are a few things I would like to add such 
 
 https://github.com/user-attachments/assets/73376601-267a-44c0-aaf6-c85fe050bbf3
 
+<!--
+
 ---
 
 jul 28
@@ -131,6 +133,7 @@ It listens to stamina draining events from the player, and can use that to ident
 
 https://github.com/user-attachments/assets/ec19d5c4-967c-46e4-8836-0397b4defee1
 
+
 ---
 jul 24
 
@@ -151,6 +154,7 @@ Having a lot of fun with them ~
 https://github.com/user-attachments/assets/9fe47dab-f284-4fa3-94ad-026ec24004b4
 
 https://github.com/user-attachments/assets/41eb4399-0bfd-4ce9-bee1-f62e7e81295c
+
 
 ---
 
@@ -190,6 +194,7 @@ https://github.com/user-attachments/assets/76d1d1a7-9418-41e9-b5af-50077f26670a
 eqs like system using unitys navmesh\
 <img width="695" height="665" alt="unity_eqs" src="https://github.com/user-attachments/assets/b3ae64e6-48f0-4d19-a6d2-9c8756fd1720" />
 
+-->
 
 <!--
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/229ddbba-b281-4883-b139-7e504c8f63e3" />
