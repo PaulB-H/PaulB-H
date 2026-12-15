@@ -1,4 +1,43 @@
+```pre
+My AI Use
+
+No  : AI Art, Music, Voices, or Story/Dialogue
+
+Yes : AI Code*
+      *With constraints, tests, documentation, and disclosure
+```
+<!--
+
+Tools:
+
+Jason Booth - MicroVerse & MicroSplat 
+   -> My first introduction to non destructive terrain tools
+   https://assetstore.unity.com/publishers/25047
+
+Wave Harmonics - Crest (5)
+   -> An beautiful and comprehensive water system for Unity
+   https://assetstore.unity.com/publishers/41652
+
+BOXOPHOBIC -> The Visual Engine
+    -> Unified foliage shader + a ton of features like interaction and tint
+    https://assetstore.unity.com/publishers/20529
+    
+Dicewrench - Foliage Renderer 2
+    -> Efficient GPU mass foliage rendering w/streaming and instancing 
+    https://assetstore.unity.com/publishers/9674
+
+Art
+
+NHance Studio
+    -> Stylized Modular Characters | Stylized NPC's creatures and enemies
+    https://www.nhance.studio/
+    
+--->
+---
+
 Dec 14 / 2026
+
+LLM Generated Lava Shader + Volcano Effects
 
 <img width="1602" height="1036" alt="image" src="https://github.com/user-attachments/assets/b444c65b-4ec2-46af-9cb9-a87837f05e90" />
 
@@ -8,17 +47,23 @@ Dec 5 / 2026
 
 Trees and Grass: [BK](https://www.bk-prod.fr/)
 
+LLM Generated Foliage Shaders (Not BK Ports) & Seasonal System
+
 https://github.com/user-attachments/assets/03b89e26-92c6-41b1-a69a-61efca6472a8
 
 ---
 
 Dec 2 / 2026
 
+LLM Generated water shader, with a special addition for breaking waves *but* part of the unified water shader, not an injected shape or height trick.
+
 <img width="1580" height="877" alt="big_breaker" src="https://github.com/user-attachments/assets/b2437d92-5a34-4902-b0b0-ac193fde7820" />
 
 ---
 
 Nov 29 / 2026
+
+LLM Generated water shader + Whirlpool effect, including flow + forces to pull our kinematic character under the surface
 
 https://github.com/user-attachments/assets/4b6cbe1c-87dc-45e3-9a2b-b49825d9f2f7
 
@@ -51,13 +96,15 @@ Sep 3
 
 Characters in ~ Looking much better with a Monospaced Japanese font too
 
+LLM converted HLSL port of my handmade JavaScript DigitalRain effect
+
 https://github.com/user-attachments/assets/4c842473-72b5-4bba-bc31-ee99bf65619a
 
 ---
 
 Sep 2
 
-My JavaScript DititalRain effect in HLSL, made by pointing deepseek at the repo and a few rounds of tweaks.
+First attempt at porting my JavaScript DititalRain effect to HLSL with Deepseek
 
 https://github.com/user-attachments/assets/6ce64fa0-ac74-428d-a457-4198af616301
 
@@ -107,6 +154,8 @@ Wired up player-block-hit reaction, fullscreen blood effect, and tweaked blood s
 The first attack I fail to block cause you need to be facing 60 deg to successfully block (Can tweak this for diff weapons / shields etc)
 
 Its working pretty well so far, there are a few things I would like to add such as multiple NPC's on the same faction detecting each other, and trying to flank the player / staying out of each others way during combat
+
+Player + Enemy controllers & enemy behavior LLM generated
 
 https://github.com/user-attachments/assets/73376601-267a-44c0-aaf6-c85fe050bbf3
 
