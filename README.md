@@ -1,10 +1,8 @@
 ```pre
-My AI Use
-
-No  : AI Art, Music, Voices, or Story/Dialogue
+No  : AI Art, Music, Voices, or Story
 
 Yes : AI Code*
-      *With constraints, tests, documentation, and disclosure
+      *With structure, constraints, tests, documentation, and disclosure
 ```
 <!--
 
@@ -32,6 +30,20 @@ NHance Studio
     -> Stylized Modular Characters | Stylized NPC's creatures and enemies
     https://www.nhance.studio/
     
+--->
+<!--
+---
+
+Dec 22 / 2026
+
+Don't blame AI because companies *still* don't want to spend money on or take cybersecurity seriously ~
+
+Don't blame AI because your capitalist overlords replaced you with it.\
+Did you think capitalism exists to make sure everyone has a job? ~\
+
+Don't blame AI because your local government refuses to regulate the construction of and protect you from the noise and other pollution from Data Centers ~
+
+But please, keep yelling at the computers.
 --->
 ---
 
